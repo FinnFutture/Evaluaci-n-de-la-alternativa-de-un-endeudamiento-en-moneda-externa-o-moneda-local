@@ -1,1 +1,2 @@
-# Evaluaci-n-de-la-alternativa-de-un-endeudamiento-en-moneda-externa-o-moneda-local
+# Evaluación-de-la-alternativa-de-un-endeudamiento-en-moneda-externa-o-moneda-local
+El problema crucial que enfrenta un operador financiero cuando debe tomar una decisión acerca de la conveniencia de tener un pasivo/activo en moneda externa o local, se refiere explícitamente al cálculo de la paridad cambiaria durante el período de repago del crédito y de las tasas de interés que ofrece el mercado durante dicho plazo.
